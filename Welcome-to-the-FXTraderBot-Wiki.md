@@ -1,5 +1,3 @@
-Welcome to the FXTraderBot Wiki
-
 The FXTraderBot is a high-performance foreign exchange (FX) trading analytics bot designed to collect real-time FX data, analyze geopolitical news sentiment, and provide actionable insights. This project uses Julia for backend development, with a robust infrastructure for predictive analytics and visualization.
 
 ***
