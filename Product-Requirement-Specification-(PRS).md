@@ -1,5 +1,3 @@
-# Product Requirement Specification (PRS)
-
 ## 1. Objective
 Create a high-performance FX trader bot in Julia to analyze foreign exchange market data, incorporate geopolitical news analysis, and provide real-time insights.
 
